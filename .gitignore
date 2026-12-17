@@ -1,0 +1,40 @@
+# Dependency & Build (PHP / Laravel & Frontend)
+/vendor/
+/node_modules/
+/public/build/
+/public/hot/
+/public/storage/
+
+# Environment & Konfigurasi Lokal (Jangan di-push ke GitHub!)
+.env
+.env.backup
+.env.production
+.env.local
+.phpunit.result.cache
+
+# Storage & Log Laravel
+/storage/*.key
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+
+# Database lokal / dump sementara (opsional jika hanya ingin simpan schema.sql & seed.sql)
+*.sqlite
+*.sqlite-journal
+
+# Editor & IDE
+/.vscode/
+/.idea/
+*.swp
+*.swo
+
+# File Sistem Operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# File sementara / arsip
+*.log
+*.zip
+*.rar
