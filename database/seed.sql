@@ -72,4 +72,4 @@ INSERT INTO pengeluarans (id_pengeluaran, id_kegiatan, id_bendahara, tanggal, no
 (5, NULL, 1, '2023-01-01', 150000.00, 'Uang Lelah & Bingkisan', 'P23-007: Bpk. Amim (sesuai standar, sudah diterima)', NULL),
 (6, NULL, 1, '2023-01-01', 0.00, 'Uang Lelah & Bingkisan', 'P23-009: Sdr. Soni (standar 150000, pembatalan, belum diterima)', NULL),
 (7, NULL, 1, '2023-01-01', 200000.00, 'Uang Lelah & Bingkisan', 'P23-028: RW Jakwan (sesuai standar, sudah diterima)', NULL)
-ON DUPLICATE KEY UPDATE nominal = VALUES(nominal), keterangan = VALUES(keterangan)[cite: 78, 79, 80];
+;
